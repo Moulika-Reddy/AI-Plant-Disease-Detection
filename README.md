@@ -4,6 +4,11 @@
 
 **University:** University of Central Missouri
 
+**Team Members:**
+- Moulika Reddy Karra
+- Deepa Polavaram
+- Niharika Mannepalli
+
 ## 1. Project Overview
 
 This project investigates the application of deep learning techniques for the automatic detection and classification of plant leaf diseases. The system focuses on three agricultural crops: tomato, potato, and bell pepper, covering 15 healthy and diseased plant categories.
@@ -570,7 +575,3 @@ These findings emphasize the importance of evaluating deep learning systems beyo
 6. [Keras Documentation](https://keras.io/).
 
 This project was developed for CS 5720 – Neural Networks and Deep Learning at the University of Central Missouri for academic and research purposes.
-
-# Image visualizations pending redistribution permission review
-results/gradcam/*.png
-results/similar_images/*.png
