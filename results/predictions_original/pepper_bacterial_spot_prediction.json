@@ -1,0 +1,52 @@
+{
+    "image": "pepper_bacterial_spot.jpg",
+    "true_class": null,
+    "confidence_threshold": 0.7,
+    "models_agree": false,
+    "custom_cnn": {
+        "model": "Custom CNN",
+        "predicted_class": "Pepper__bell___healthy",
+        "plant": "Bell Pepper",
+        "disease": "None",
+        "status": "Healthy",
+        "confidence": 0.9999978542327881,
+        "low_confidence": false,
+        "top_predictions": [
+            {
+                "class": "Pepper bell healthy",
+                "confidence": 0.9999978542327881
+            },
+            {
+                "class": "Potato Early blight",
+                "confidence": 1.4466213542618789e-06
+            },
+            {
+                "class": "Pepper bell Bacterial spot",
+                "confidence": 6.164797241581255e-07
+            }
+        ]
+    },
+    "mobilenetv2": {
+        "model": "MobileNetV2",
+        "predicted_class": "Pepper__bell___Bacterial_spot",
+        "plant": "Bell Pepper",
+        "disease": "Bacterial spot",
+        "status": "Diseased",
+        "confidence": 0.9999362230300903,
+        "low_confidence": false,
+        "top_predictions": [
+            {
+                "class": "Pepper bell Bacterial spot",
+                "confidence": 0.9999362230300903
+            },
+            {
+                "class": "Potato Early blight",
+                "confidence": 6.362219573929906e-05
+            },
+            {
+                "class": "Pepper bell healthy",
+                "confidence": 1.1682784162303506e-07
+            }
+        ]
+    }
+}

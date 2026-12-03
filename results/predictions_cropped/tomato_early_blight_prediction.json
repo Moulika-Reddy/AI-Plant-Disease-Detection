@@ -1,0 +1,52 @@
+{
+    "image": "tomato_early_blight.jpg",
+    "true_class": null,
+    "confidence_threshold": 0.7,
+    "models_agree": false,
+    "custom_cnn": {
+        "model": "Custom CNN",
+        "predicted_class": "Tomato_healthy",
+        "plant": "Tomato",
+        "disease": "None",
+        "status": "Healthy",
+        "confidence": 0.9796053171157837,
+        "low_confidence": false,
+        "top_predictions": [
+            {
+                "class": "Tomato healthy",
+                "confidence": 0.9796053171157837
+            },
+            {
+                "class": "Potato Early blight",
+                "confidence": 0.01186368428170681
+            },
+            {
+                "class": "Potato healthy",
+                "confidence": 0.004990800283849239
+            }
+        ]
+    },
+    "mobilenetv2": {
+        "model": "MobileNetV2",
+        "predicted_class": "Potato___Early_blight",
+        "plant": "Potato",
+        "disease": "Early blight",
+        "status": "Diseased",
+        "confidence": 0.4653390645980835,
+        "low_confidence": true,
+        "top_predictions": [
+            {
+                "class": "Potato Early blight",
+                "confidence": 0.4653390645980835
+            },
+            {
+                "class": "Tomato Septoria leaf spot",
+                "confidence": 0.1303643137216568
+            },
+            {
+                "class": "Tomato Leaf Mold",
+                "confidence": 0.09221632778644562
+            }
+        ]
+    }
+}

@@ -1,0 +1,25 @@
+
+# AI-Based Plant Disease Detection
+# Python version used: 3.12.14
+
+# Deep learning
+tensorflow==2.18.1
+keras==3.15.1
+
+# Numerical and data processing
+numpy==2.0.2
+pandas==3.1.2
+
+# Visualization
+matplotlib==3.11.2
+
+# Machine learning and evaluation
+scikit-learn==1.9.1
+
+# Image processing and duplicate detection
+Pillow==13.0.0
+ImageHash==4.3.2
+
+# Supporting dependencies
+scipy==1.18.1
+h5py==3.16.0

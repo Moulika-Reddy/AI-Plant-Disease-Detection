@@ -1,0 +1,52 @@
+{
+    "image": "tomato_early_blight.jpg",
+    "true_class": null,
+    "confidence_threshold": 0.7,
+    "models_agree": false,
+    "custom_cnn": {
+        "model": "Custom CNN",
+        "predicted_class": "Tomato_healthy",
+        "plant": "Tomato",
+        "disease": "None",
+        "status": "Healthy",
+        "confidence": 0.9947921633720398,
+        "low_confidence": false,
+        "top_predictions": [
+            {
+                "class": "Tomato healthy",
+                "confidence": 0.9947921633720398
+            },
+            {
+                "class": "Potato healthy",
+                "confidence": 0.003923520911484957
+            },
+            {
+                "class": "Tomato Bacterial spot",
+                "confidence": 0.0003170702839270234
+            }
+        ]
+    },
+    "mobilenetv2": {
+        "model": "MobileNetV2",
+        "predicted_class": "Pepper__bell___Bacterial_spot",
+        "plant": "Bell Pepper",
+        "disease": "Bacterial spot",
+        "status": "Diseased",
+        "confidence": 0.4084227681159973,
+        "low_confidence": true,
+        "top_predictions": [
+            {
+                "class": "Pepper bell Bacterial spot",
+                "confidence": 0.4084227681159973
+            },
+            {
+                "class": "Potato Early blight",
+                "confidence": 0.3428635001182556
+            },
+            {
+                "class": "Tomato Bacterial spot",
+                "confidence": 0.10090911388397217
+            }
+        ]
+    }
+}

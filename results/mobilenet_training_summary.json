@@ -1,0 +1,28 @@
+{
+    "model": "MobileNetV2",
+    "pretrained_weights": "ImageNet",
+    "image_size": [
+        128,
+        128
+    ],
+    "batch_size": 32,
+    "total_classes": 15,
+    "feature_epochs_completed": 10,
+    "finetune_epochs_completed": 10,
+    "epochs_completed": 20,
+    "best_epoch": 20,
+    "best_phase": "Fine-Tuning",
+    "total_parameters": 2423887,
+    "feature_trainable_parameters": 165903,
+    "finetune_trainable_parameters": 1676623,
+    "feature_training_time_seconds": 452.48466029111296,
+    "finetune_training_time_seconds": 498.678966416046,
+    "training_time_seconds": 952.6044393749908,
+    "training_time_minutes": 15.876740656249845,
+    "feature_validation_loss": 0.3852435052394867,
+    "feature_validation_accuracy": 0.8724506497383118,
+    "finetune_validation_loss": 0.30157819390296936,
+    "finetune_validation_accuracy": 0.9132405519485474,
+    "validation_loss": 0.30157819390296936,
+    "validation_accuracy": 0.9132405519485474
+}

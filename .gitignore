@@ -1,14 +1,23 @@
 
+# ==========================================
+# AI-Based Plant Disease Detection
+# ==========================================
+
 # Original and cleaned image datasets
 data/raw/
 data/cleaned/
 
+# External images - pending source and license verification
+data/external_test/
+data/external_test_cropped/
+
 # Local VS Code settings
 .vscode/
 
-# Python temporary files
+# Python temporary and cache files
 __pycache__/
 *.pyc
+*.pyo
 .DS_Store
 
 # Conda and virtual environments
@@ -21,5 +30,16 @@ models/*.keras
 models/*.h5
 models/*.weights.h5
 
+# Retain only the two final trained models
+!models/best_cnn.keras
+!models/best_mobilenet.keras
+
 # TensorFlow training logs
 logs/
+
+# Initial prediction outputs
+results/predictions/
+
+# External prediction images - pending permission review
+results/predictions_original/*.png
+results/predictions_cropped/*.png

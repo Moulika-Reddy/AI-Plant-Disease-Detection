@@ -1,0 +1,15 @@
+# Normalize text file line endings
+* text=auto
+
+*.py text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+
+# Binary files
+*.keras binary
+*.h5 binary
+*.png binary
+*.jpg binary
+*.jpeg binary

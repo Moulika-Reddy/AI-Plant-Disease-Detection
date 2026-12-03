@@ -1,0 +1,5 @@
+image_type,model,total_images,top1_correct_count,top1_accuracy_pct,top2_accuracy_pct,top3_accuracy_pct,plant_accuracy_pct,health_status_accuracy_pct,mean_confidence_pct,mean_incorrect_confidence_pct,low_confidence_count,high_confidence_error_count,model_agreement_pct
+Original,Custom CNN,6,1,16.6667,33.3333,50.0,50.0,33.3333,86.7541,84.7506,1,4,0.0
+Original,MobileNetV2,6,1,16.6667,66.6667,66.6667,50.0,66.6667,70.0535,64.0654,3,2,0.0
+Cropped,Custom CNN,6,1,16.6667,16.6667,33.3333,50.0,16.6667,86.787,84.1934,1,4,0.0
+Cropped,MobileNetV2,6,2,33.3333,66.6667,66.6667,50.0,83.3333,74.6999,74.3934,3,2,0.0

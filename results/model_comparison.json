@@ -1,0 +1,36 @@
+[
+    {
+        "model": "Custom CNN",
+        "test_images": 3088,
+        "total_parameters": 111695,
+        "test_loss": 0.8535253405570984,
+        "test_accuracy": 0.7548575129533679,
+        "macro_precision": 0.7387344333908316,
+        "macro_recall": 0.7654905341955826,
+        "macro_f1": 0.7427431813102394,
+        "weighted_precision": 0.7802390626959151,
+        "weighted_recall": 0.7548575129533679,
+        "weighted_f1": 0.7591666177861948,
+        "correct_predictions": 2331,
+        "incorrect_predictions": 757,
+        "inference_time_ms": 0.39869337199422306,
+        "model_size_mb": 1.3381109237670898
+    },
+    {
+        "model": "MobileNetV2",
+        "test_images": 3088,
+        "total_parameters": 2423887,
+        "test_loss": 0.3727990686893463,
+        "test_accuracy": 0.9047927461139896,
+        "macro_precision": 0.8989410113261249,
+        "macro_recall": 0.910575512888448,
+        "macro_f1": 0.9003177701468991,
+        "weighted_precision": 0.9118170156557477,
+        "weighted_recall": 0.9047927461139896,
+        "weighted_f1": 0.904485487420461,
+        "correct_predictions": 2794,
+        "incorrect_predictions": 294,
+        "inference_time_ms": 1.9704094622585766,
+        "model_size_mb": 22.625276565551758
+    }
+]

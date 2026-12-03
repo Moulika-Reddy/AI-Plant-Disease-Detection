@@ -1,0 +1,15 @@
+model,metric,original_pct,cropped_pct,change_percentage_points
+Custom CNN,top1_accuracy_pct,16.6667,16.6667,0.0
+Custom CNN,top2_accuracy_pct,33.3333,16.6667,-16.6667
+Custom CNN,top3_accuracy_pct,50.0,33.3333,-16.6667
+Custom CNN,plant_accuracy_pct,50.0,50.0,0.0
+Custom CNN,health_status_accuracy_pct,33.3333,16.6667,-16.6667
+Custom CNN,mean_confidence_pct,86.7541,86.787,0.0329
+Custom CNN,mean_incorrect_confidence_pct,84.7506,84.1934,-0.5572
+MobileNetV2,top1_accuracy_pct,16.6667,33.3333,16.6667
+MobileNetV2,top2_accuracy_pct,66.6667,66.6667,0.0
+MobileNetV2,top3_accuracy_pct,66.6667,66.6667,0.0
+MobileNetV2,plant_accuracy_pct,50.0,50.0,0.0
+MobileNetV2,health_status_accuracy_pct,66.6667,83.3333,16.6667
+MobileNetV2,mean_confidence_pct,70.0535,74.6999,4.6464
+MobileNetV2,mean_incorrect_confidence_pct,64.0654,74.3934,10.3279

@@ -1,0 +1,184 @@
+{
+    "unique_external_images": 6,
+    "image_conditions": [
+        "Original",
+        "Cropped"
+    ],
+    "total_model_predictions": 24,
+    "expected_labels": {
+        "pepper_bacterial_spot": "Pepper bell Bacterial spot",
+        "pepper_healthy": "Pepper bell healthy",
+        "potato_early_blight": "Potato Early blight",
+        "tomato_early_blight": "Tomato Early blight",
+        "tomato_healthy": "Tomato healthy",
+        "tomato_late_blight": "Tomato Late blight"
+    },
+    "label_note": "Expected labels require verification against original image sources.",
+    "metrics": [
+        {
+            "image_type": "Original",
+            "model": "Custom CNN",
+            "total_images": 6,
+            "top1_correct_count": 1,
+            "top1_accuracy_pct": 16.6667,
+            "top2_accuracy_pct": 33.3333,
+            "top3_accuracy_pct": 50.0,
+            "plant_accuracy_pct": 50.0,
+            "health_status_accuracy_pct": 33.3333,
+            "mean_confidence_pct": 86.7541,
+            "mean_incorrect_confidence_pct": 84.7506,
+            "low_confidence_count": 1,
+            "high_confidence_error_count": 4,
+            "model_agreement_pct": 0.0
+        },
+        {
+            "image_type": "Original",
+            "model": "MobileNetV2",
+            "total_images": 6,
+            "top1_correct_count": 1,
+            "top1_accuracy_pct": 16.6667,
+            "top2_accuracy_pct": 66.6667,
+            "top3_accuracy_pct": 66.6667,
+            "plant_accuracy_pct": 50.0,
+            "health_status_accuracy_pct": 66.6667,
+            "mean_confidence_pct": 70.0535,
+            "mean_incorrect_confidence_pct": 64.0654,
+            "low_confidence_count": 3,
+            "high_confidence_error_count": 2,
+            "model_agreement_pct": 0.0
+        },
+        {
+            "image_type": "Cropped",
+            "model": "Custom CNN",
+            "total_images": 6,
+            "top1_correct_count": 1,
+            "top1_accuracy_pct": 16.6667,
+            "top2_accuracy_pct": 16.6667,
+            "top3_accuracy_pct": 33.3333,
+            "plant_accuracy_pct": 50.0,
+            "health_status_accuracy_pct": 16.6667,
+            "mean_confidence_pct": 86.787,
+            "mean_incorrect_confidence_pct": 84.1934,
+            "low_confidence_count": 1,
+            "high_confidence_error_count": 4,
+            "model_agreement_pct": 0.0
+        },
+        {
+            "image_type": "Cropped",
+            "model": "MobileNetV2",
+            "total_images": 6,
+            "top1_correct_count": 2,
+            "top1_accuracy_pct": 33.3333,
+            "top2_accuracy_pct": 66.6667,
+            "top3_accuracy_pct": 66.6667,
+            "plant_accuracy_pct": 50.0,
+            "health_status_accuracy_pct": 83.3333,
+            "mean_confidence_pct": 74.6999,
+            "mean_incorrect_confidence_pct": 74.3934,
+            "low_confidence_count": 3,
+            "high_confidence_error_count": 2,
+            "model_agreement_pct": 0.0
+        }
+    ],
+    "cropping_effect": [
+        {
+            "model": "Custom CNN",
+            "metric": "top1_accuracy_pct",
+            "original_pct": 16.6667,
+            "cropped_pct": 16.6667,
+            "change_percentage_points": 0.0
+        },
+        {
+            "model": "Custom CNN",
+            "metric": "top2_accuracy_pct",
+            "original_pct": 33.3333,
+            "cropped_pct": 16.6667,
+            "change_percentage_points": -16.6667
+        },
+        {
+            "model": "Custom CNN",
+            "metric": "top3_accuracy_pct",
+            "original_pct": 50.0,
+            "cropped_pct": 33.3333,
+            "change_percentage_points": -16.6667
+        },
+        {
+            "model": "Custom CNN",
+            "metric": "plant_accuracy_pct",
+            "original_pct": 50.0,
+            "cropped_pct": 50.0,
+            "change_percentage_points": 0.0
+        },
+        {
+            "model": "Custom CNN",
+            "metric": "health_status_accuracy_pct",
+            "original_pct": 33.3333,
+            "cropped_pct": 16.6667,
+            "change_percentage_points": -16.6667
+        },
+        {
+            "model": "Custom CNN",
+            "metric": "mean_confidence_pct",
+            "original_pct": 86.7541,
+            "cropped_pct": 86.787,
+            "change_percentage_points": 0.0329
+        },
+        {
+            "model": "Custom CNN",
+            "metric": "mean_incorrect_confidence_pct",
+            "original_pct": 84.7506,
+            "cropped_pct": 84.1934,
+            "change_percentage_points": -0.5572
+        },
+        {
+            "model": "MobileNetV2",
+            "metric": "top1_accuracy_pct",
+            "original_pct": 16.6667,
+            "cropped_pct": 33.3333,
+            "change_percentage_points": 16.6667
+        },
+        {
+            "model": "MobileNetV2",
+            "metric": "top2_accuracy_pct",
+            "original_pct": 66.6667,
+            "cropped_pct": 66.6667,
+            "change_percentage_points": 0.0
+        },
+        {
+            "model": "MobileNetV2",
+            "metric": "top3_accuracy_pct",
+            "original_pct": 66.6667,
+            "cropped_pct": 66.6667,
+            "change_percentage_points": 0.0
+        },
+        {
+            "model": "MobileNetV2",
+            "metric": "plant_accuracy_pct",
+            "original_pct": 50.0,
+            "cropped_pct": 50.0,
+            "change_percentage_points": 0.0
+        },
+        {
+            "model": "MobileNetV2",
+            "metric": "health_status_accuracy_pct",
+            "original_pct": 66.6667,
+            "cropped_pct": 83.3333,
+            "change_percentage_points": 16.6667
+        },
+        {
+            "model": "MobileNetV2",
+            "metric": "mean_confidence_pct",
+            "original_pct": 70.0535,
+            "cropped_pct": 74.6999,
+            "change_percentage_points": 4.6464
+        },
+        {
+            "model": "MobileNetV2",
+            "metric": "mean_incorrect_confidence_pct",
+            "original_pct": 64.0654,
+            "cropped_pct": 74.3934,
+            "change_percentage_points": 10.3279
+        }
+    ],
+    "limitation": "Six external images provide an exploratory evaluation and do not establish general real-world model performance."
+}

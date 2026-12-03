@@ -1,0 +1,17 @@
+{
+    "model": "Custom CNN",
+    "test_images": 3088,
+    "total_parameters": 111695,
+    "test_loss": 0.8535253405570984,
+    "test_accuracy": 0.7548575129533679,
+    "macro_precision": 0.7387344333908316,
+    "macro_recall": 0.7654905341955826,
+    "macro_f1": 0.7427431813102394,
+    "weighted_precision": 0.7802390626959151,
+    "weighted_recall": 0.7548575129533679,
+    "weighted_f1": 0.7591666177861948,
+    "correct_predictions": 2331,
+    "incorrect_predictions": 757,
+    "inference_time_ms": 0.39869337199422306,
+    "model_size_mb": 1.3381109237670898
+}

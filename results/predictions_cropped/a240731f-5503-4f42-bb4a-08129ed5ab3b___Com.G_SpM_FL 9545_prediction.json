@@ -1,0 +1,54 @@
+{
+    "image": "a240731f-5503-4f42-bb4a-08129ed5ab3b___Com.G_SpM_FL 9545.JPG",
+    "true_class": "Tomato_Spider_mites_Two_spotted_spider_mite",
+    "confidence_threshold": 0.7,
+    "models_agree": false,
+    "custom_cnn": {
+        "model": "Custom CNN",
+        "predicted_class": "Potato___healthy",
+        "plant": "Potato",
+        "disease": "None",
+        "status": "Healthy",
+        "confidence": 0.30250072479248047,
+        "low_confidence": true,
+        "top_predictions": [
+            {
+                "class": "Potato healthy",
+                "confidence": 0.30250072479248047
+            },
+            {
+                "class": "Tomato Leaf Mold",
+                "confidence": 0.22121243178844452
+            },
+            {
+                "class": "Tomato Spider mites Two spotted spider mite",
+                "confidence": 0.13409395515918732
+            }
+        ],
+        "correct": false
+    },
+    "mobilenetv2": {
+        "model": "MobileNetV2",
+        "predicted_class": "Tomato_Spider_mites_Two_spotted_spider_mite",
+        "plant": "Tomato",
+        "disease": "Spider mites Two spotted spider mite",
+        "status": "Diseased",
+        "confidence": 0.8578134775161743,
+        "low_confidence": false,
+        "top_predictions": [
+            {
+                "class": "Tomato Spider mites Two spotted spider mite",
+                "confidence": 0.8578134775161743
+            },
+            {
+                "class": "Tomato Target Spot",
+                "confidence": 0.10039174556732178
+            },
+            {
+                "class": "Tomato healthy",
+                "confidence": 0.010488980449736118
+            }
+        ],
+        "correct": true
+    }
+}

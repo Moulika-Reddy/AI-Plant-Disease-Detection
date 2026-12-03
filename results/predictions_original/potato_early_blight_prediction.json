@@ -1,0 +1,52 @@
+{
+    "image": "potato_early_blight.jpg",
+    "true_class": null,
+    "confidence_threshold": 0.7,
+    "models_agree": false,
+    "custom_cnn": {
+        "model": "Custom CNN",
+        "predicted_class": "Tomato__Tomato_YellowLeaf__Curl_Virus",
+        "plant": "Tomato",
+        "disease": "YellowLeaf Curl Virus",
+        "status": "Diseased",
+        "confidence": 0.4616372883319855,
+        "low_confidence": true,
+        "top_predictions": [
+            {
+                "class": "Tomato Tomato YellowLeaf Curl Virus",
+                "confidence": 0.4616372883319855
+            },
+            {
+                "class": "Pepper bell healthy",
+                "confidence": 0.4566323161125183
+            },
+            {
+                "class": "Potato healthy",
+                "confidence": 0.07644739001989365
+            }
+        ]
+    },
+    "mobilenetv2": {
+        "model": "MobileNetV2",
+        "predicted_class": "Pepper__bell___Bacterial_spot",
+        "plant": "Bell Pepper",
+        "disease": "Bacterial spot",
+        "status": "Diseased",
+        "confidence": 0.5846676230430603,
+        "low_confidence": true,
+        "top_predictions": [
+            {
+                "class": "Pepper bell Bacterial spot",
+                "confidence": 0.5846676230430603
+            },
+            {
+                "class": "Potato Early blight",
+                "confidence": 0.256878525018692
+            },
+            {
+                "class": "Tomato Early blight",
+                "confidence": 0.12522698938846588
+            }
+        ]
+    }
+}

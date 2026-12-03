@@ -1,0 +1,52 @@
+{
+    "image": "tomato_healthy.jpg",
+    "true_class": null,
+    "confidence_threshold": 0.7,
+    "models_agree": false,
+    "custom_cnn": {
+        "model": "Custom CNN",
+        "predicted_class": "Potato___Early_blight",
+        "plant": "Potato",
+        "disease": "Early blight",
+        "status": "Diseased",
+        "confidence": 0.797336220741272,
+        "low_confidence": false,
+        "top_predictions": [
+            {
+                "class": "Potato Early blight",
+                "confidence": 0.797336220741272
+            },
+            {
+                "class": "Tomato healthy",
+                "confidence": 0.16464556753635406
+            },
+            {
+                "class": "Tomato Target Spot",
+                "confidence": 0.017740586772561073
+            }
+        ]
+    },
+    "mobilenetv2": {
+        "model": "MobileNetV2",
+        "predicted_class": "Tomato_Early_blight",
+        "plant": "Tomato",
+        "disease": "Early blight",
+        "status": "Diseased",
+        "confidence": 0.8686098456382751,
+        "low_confidence": false,
+        "top_predictions": [
+            {
+                "class": "Tomato Early blight",
+                "confidence": 0.8686098456382751
+            },
+            {
+                "class": "Tomato Late blight",
+                "confidence": 0.11990947276353836
+            },
+            {
+                "class": "Tomato Tomato YellowLeaf Curl Virus",
+                "confidence": 0.003527196357026696
+            }
+        ]
+    }
+}

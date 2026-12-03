@@ -1,0 +1,16 @@
+{
+    "model": "Custom CNN",
+    "image_size": [
+        128,
+        128
+    ],
+    "batch_size": 32,
+    "total_classes": 15,
+    "epochs_completed": 15,
+    "best_epoch": 10,
+    "total_parameters": 111695,
+    "training_time_seconds": 556.9209561250173,
+    "training_time_minutes": 9.282015935416954,
+    "validation_loss": 0.7524667978286743,
+    "validation_accuracy": 0.7707996368408203
+}
